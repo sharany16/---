@@ -1,0 +1,10 @@
+{
+  "appId": "com.knowledge.adventurers2026",
+  "appName": "مغامرو المعرفة 2026",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0a1433"
+  }
+}
